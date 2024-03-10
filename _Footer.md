@@ -1,1 +1,1 @@
-Разработка и поддержка sergey.blashkevich@digis.ru
+Разработка и поддержка <a href="mailto:sergey.blashkevich@digis.ru" target="_newtab">sergey.blashkevich@digis.ru</a>
