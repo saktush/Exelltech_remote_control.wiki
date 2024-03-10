@@ -1,1 +1,7 @@
-Разработка и поддержка <a href="mailto:sergey.blashkevich@digis.ru" target="_newtab">sergey.blashkevich@digis.ru</a>
+<center>
+<span style="color: grey; font-size: small;"> 
+© разработка и поддержка 
+<a href="mailto: sergey.blashkevich@digis.ru, ?subject="GITHUB Exelltech remote">
+sergey.blashkevich@digis.ru
+</span>
+</center>
